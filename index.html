@@ -1,0 +1,119 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>NutriPlan</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="app-shell">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+      <a href="#/home" class="side-brand">
+        <span class="brand-logo">
+          <i class="fa-solid fa-leaf"></i>
+        </span>
+
+        <span>
+          <b>NutriPlan</b>
+          <small>Your Wellness Journey</small>
+        </span>
+      </a>
+
+      <div class="side-label">MAIN MENU</div>
+
+      <nav class="side-nav">
+        <a href="#/home" data-route="home">
+          <i class="fa-solid fa-utensils"></i>
+          <span>Meals &amp; Recipes</span>
+        </a>
+
+        <a href="#/scanner" data-route="scanner">
+          <i class="fa-solid fa-barcode"></i>
+          <span>Product Scanner</span>
+        </a>
+
+        <a href="#/foodlog" data-route="foodlog">
+          <i class="fa-solid fa-calculator"></i>
+          <span>Food Log</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-user">
+        <img
+          src="https://randomuser.me/api/portraits/men/32.jpg"
+          alt="User profile"
+        >
+
+        <div>
+          <b>Youssef Amir</b>
+          <small>Premium Member</small>
+        </div>
+
+        <i class="fa-solid fa-chevron-down"></i>
+      </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-shell">
+
+      <header class="topbar">
+        <div>
+          <h1 id="pageTitle">Meals &amp; Recipes</h1>
+          <p id="pageSubtitle">
+            Discover delicious and nutritious recipes tailored for you
+          </p>
+        </div>
+      </header>
+
+      <main id="pageContent"></main>
+
+    </div>
+
+  </div>
+
+  <!-- Toast Messages -->
+  <div
+    id="toastContainer"
+    class="toast-container position-fixed bottom-0 end-0 p-3"
+  ></div>
+
+  <!-- Scripts -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+  ></script>
+
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
+
